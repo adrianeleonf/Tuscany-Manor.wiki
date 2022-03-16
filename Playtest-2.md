@@ -1,0 +1,3 @@
+After Reviewing the second version of my map. 
+I realized that while the map itself was very balanced in terms of gameplay, some of the gunfights were taking too long and there was not that much-provided cover. 
+I decided to iterate upon this and edit some of the geometry of the assets so that they would serve a lot better as cover for the players. I also reduced the armor pickups which were essentially what were causing the gunfights to take so long
