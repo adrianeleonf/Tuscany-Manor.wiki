@@ -2,7 +2,7 @@ Tuscany Manor First release out now!
 
 https://github.com/adrianeleonf/Quake-Map/releases/tag/v1.0.0
 
-[![YouTube thumbnail](https://youtu.be/Grt-rwCO_GM)](https://youtu.be/Grt-rwCO_GM)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=Grt-rwCO_GM)](https://youtu.be/Grt-rwCO_GM)
 
 
 ![image](https://user-images.githubusercontent.com/82416524/159586596-c633eb62-a820-488d-9d44-d05bac1cd7b1.png)
