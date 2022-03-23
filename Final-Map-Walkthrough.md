@@ -4,9 +4,6 @@ https://github.com/adrianeleonf/Quake-Map/releases/tag/v1.0.0
 
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=Grt-rwCO_GM)](https://youtu.be/Grt-rwCO_GM)
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/_TAY-U9eACg)
-
-
 ![image](https://user-images.githubusercontent.com/82416524/159586596-c633eb62-a820-488d-9d44-d05bac1cd7b1.png)
 
 ![image](https://user-images.githubusercontent.com/82416524/159586633-2c7a42d4-6044-4a36-9f8e-497ccd7146b4.png)
